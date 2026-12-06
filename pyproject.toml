@@ -1,0 +1,22 @@
+[project]
+name = "parking-fines"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools]
+packages = ["parking_fines"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+exclude = [".venv"]
+
+[project.scripts]
+parking-fines = "parking_fines.parking_fines:main"
